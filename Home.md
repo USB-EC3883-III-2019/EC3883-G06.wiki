@@ -8,12 +8,12 @@
 
 - Parte I: Diseño e implementación de un SONAR/LIDAR
   - Anteproyecto.
-    - [Objetivos](#)
-    - [Justificación](#)
-    - [Requerimientos](#)
-    - [Metodología.](#)
-    - [Recursos disponibles](#)
-    - [Referencias.](#)
+    - [Objetivos](parte_I/anteproyecto/objetivos.md)
+    - [Justificación](parte_I/anteproyecto/justificacion.md)
+    - [Requerimientos](parte_I/anteproyecto/requerimientos.md)
+    - [Metodología.](parte_I/anteproyecto/metodologia.md)
+    - [Recursos disponibles](parte_I/anteproyecto/recursos_disponibles.md)
+    - [Referencias.](parte_I/anteproyecto/referencias.md)
   - Informe final.
     - [Objetivos](#)
     - [Justificación](#)
