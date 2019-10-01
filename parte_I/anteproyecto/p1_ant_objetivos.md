@@ -9,5 +9,5 @@
   - Transmitir la información de posición del motor y mediciones análogicas realizadas a una computadora bajo un protocolo de entramado.
   - Implementar un programa interfaz con el usuario capaz de presentar los resultados obtenidos de forma visual.
 
-[Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_ant_justificacion)
-[Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)
+[Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_ant_justificacion)  
+[Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)   
