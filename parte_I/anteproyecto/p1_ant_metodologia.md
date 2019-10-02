@@ -20,6 +20,10 @@ La interfaz gráfica sera programada en el lenguaje _python_, usando la librerí
 
 El prototipo de la interfaz consiste en ubicar en la región superior de la interfaz la gráfica a mostrar con su respectiva _toolbar_, para luego añadir botones en la parte inferior que permitan seleccionar las opciones de filtro (activado o desactivado) y el modo de operación (_SONAR_, _LiDAR_ o _FUSIÓN_).
 
+A continuación se muestra un prototipo de la interfaz gráfica:
+
+![Interfaz Gráfica](parte_I/anteproyecto/images/Interfaz.PNG)<br>
+*Figura X. Prototipo para la interfaz gráfica*
 
 
 
