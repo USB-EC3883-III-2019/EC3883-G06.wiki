@@ -4,14 +4,14 @@
 
 A continuación se muestra el diagrama de conexión del proyecto:
 
-![Diagrama de conexión](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/images/DiagramaConexion.png)
+![Diagrama de conexión](parte_I/anteproyecto/images/DiagramaConexion.png)
 *Figura X. Diagrama de conexión del sistema SOLINDAR*
 
 ### Protocolo de comunicación
 
 Se muestra a continuación el diagrama del protocolo de comunicación a utilizar:
 
-![Diagrama de Protocolo de comunicación](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/images/ProtocoloCom.png)
+![Diagrama de Protocolo de comunicación](parte_I/anteproyecto/images/ProtocoloCom.png)
 *Figura X. Protocolo de comunicación*
 
 ### Interfaz gráfica para la visualización de los datos
