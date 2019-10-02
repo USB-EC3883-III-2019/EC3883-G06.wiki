@@ -4,14 +4,14 @@
 
 A continuación se muestra el diagrama de conexión del proyecto:
 
-![Diagrama de conexión](images/DiagramaConexion.png)<br>
+![Diagrama de conexión](parte_I/anteproyecto/images/DiagramaConexion.png)
 *Figura X. Diagrama de conexión del sistema SOLINDAR*
 
 ### Protocolo de comunicación
 
 Se muestra a continuación el diagrama del protocolo de comunicación a utilizar:
 
-![Diagrama de Protocolo de comunicación](images/ProtocoloCom.png)<br>
+![Diagrama de Protocolo de comunicación](parte_I/anteproyecto/images/ProtocoloCom.png)
 *Figura X. Protocolo de comunicación*
 
 ### Interfaz gráfica para la visualización de los datos
@@ -22,7 +22,7 @@ El prototipo de la interfaz consiste en ubicar en la región superior de la inte
 
 A continuación se muestra un prototipo de la interfaz gráfica:
 
-![Interfaz Gráfica](images/Interfaz.png)<br>
+![Interfaz Gráfica](parte_I/anteproyecto/images/Interfaz.png)<br>
 *Figura X. Prototipo para la interfaz gráfica*
 
 
