@@ -4,14 +4,14 @@
 
 A continuación se muestra el diagrama de conexión del proyecto:
 
-![Diagrama de conexión](images/DiagramaConexion.png)
+![Diagrama de conexión](images/DiagramaConexion.png)<br>
 *Figura X. Diagrama de conexión del sistema SOLINDAR*
 
 ### Protocolo de comunicación
 
 Se muestra a continuación el diagrama del protocolo de comunicación a utilizar:
 
-![Diagrama de Protocolo de comunicación](images/ProtocoloCom.png)
+![Diagrama de Protocolo de comunicación](images/ProtocoloCom.png)<br>
 *Figura X. Protocolo de comunicación*
 
 ### Interfaz gráfica para la visualización de los datos
@@ -20,6 +20,10 @@ La interfaz gráfica sera programada en el lenguaje _python_, usando la librerí
 
 El prototipo de la interfaz consiste en ubicar en la región superior de la interfaz la gráfica a mostrar con su respectiva _toolbar_, para luego añadir botones en la parte inferior que permitan seleccionar las opciones de filtro (activado o desactivado) y el modo de operación (_SONAR_, _LiDAR_ o _FUSIÓN_).
 
+A continuación se muestra un prototipo de la interfaz gráfica:
+
+![Interfaz Gráfica](images/Interfaz.png)<br>
+*Figura X. Prototipo para la interfaz gráfica*
 
 
 
