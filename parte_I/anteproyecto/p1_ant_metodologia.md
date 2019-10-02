@@ -22,7 +22,7 @@ El prototipo de la interfaz consiste en ubicar en la región superior de la inte
 
 A continuación se muestra un prototipo de la interfaz gráfica:
 
-![Interfaz Gráfica](parte_I/anteproyecto/images/Interfaz.png)<br>
+![Interfaz Gráfica](parte_I/anteproyecto/images/Interfaz.PNG)<br>
 *Figura X. Prototipo para la interfaz gráfica*
 
 
