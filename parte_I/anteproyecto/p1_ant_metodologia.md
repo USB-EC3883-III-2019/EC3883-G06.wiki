@@ -32,6 +32,8 @@ Para ambos sensores se emplearán circuitos de acondicionamiento para adecuar su
 
 Luego de obtener digitalmente ambas señales, se dará la opción de acitvar o no (mediante la interfaz gráfica) un filtro digital, el cual consistirá básicamente en obtener el promedio de las muestras recibidas.
 
+![Estructura firmware](parte_I/anteproyecto/images/Estructura firmware.png)
+
 ### Protocolo de comunicación
 
 El protocolo de comunicaciones a emplear transmite tres elementos de información relevantes para el sistema: la posición del motor de pasos en todo instante de tiempo, el valor 9 bits correspondiente a la duración del eco de ultrasonido, y el valor de 12 bits del ADC proveniente del sensor IR:
