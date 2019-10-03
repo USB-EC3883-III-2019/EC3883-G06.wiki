@@ -4,7 +4,7 @@
 
   El proyecto planteado requiere el desarrollo de un sistema con aspectos tanto de bajo como de alto nivel. Primeramente es necesario transductores de infrarrojo y ultrasonido para aproximar distancias desde el punto de observación, lo que implica circuitos de acondicionamiento capaces de preparar la señal para el microcontrolador a emplear. Igualmente, se necesita un motor perfectamente sincronizado con el período de adquisición de datos. A nivel de firmware es necesario implementar el control del motor, la digitalización de las mediciones, un protocolo de comunicación con un dispositivo informático final, y la sincronización de estas tareas. Finalmente, es necesario procesar la información obtenida en la computadora, de manera que el usuario sea capaz de observar el mapa generado por el barrido de los sensores, así como seleccionar el tipo de vista.
 
-  La interconexión de todos estos elementos a nivel de hardware se pueden apreviar a continuación:
+  La interconexión de todos estos elementos a nivel de hardware se pueden apreciar a continuación:
 
 ![Diagrama de conexión](parte_I/anteproyecto/images/DiagramaConexion.png)
 *Figura X. Diagrama de conexión del sistema SOLINDAR*
