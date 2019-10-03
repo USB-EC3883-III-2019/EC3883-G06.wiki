@@ -18,7 +18,7 @@ Vale la pena destacar la presencia de circuitos intermedios entre los módulos, 
   Los detalles de los circuitos de acondicionamiento aun están por definirse. Sin embargo, se plantea lo siguiente:
 
   - **Acondicionamiento para el sensor IR:** de ser necesario para mejorar la resolución en el proceso de digitalización, se requerirá la amplificación y el ajuste de nivel de la señal, lo cual se puede implementar satisfactoriamente mediante OpAms en sus configuraciones no inversora y diferencial.
-  - **Acondicionamiento para el sensor de ultrasonido**: debido a que la salida es TTL 5V, es necesario verificar la compatibilidad de esta con el receptor PWM del microcontrolador, y en caso de diferir en voltajes, implementar un buffer activado por la circuitería del sensor y alimentado por el voltaje requerido por el microcontrolador.
+  - **Acondicionamiento para el sensor de ultrasonido**: debido a que la salida es TTL 5V, es necesario verificar la compatibilidad de esta con el GPIO del microcontrolador, y en caso de diferir en voltajes, implementar un buffer activado por la circuitería del sensor y alimentado por el voltaje requerido por el microcontrolador.
 
 ### Estructura del firmware.
 
@@ -34,7 +34,7 @@ Luego de obtener digitalmente ambas señales, se dará la opción de acitvar o n
 
 ### Protocolo de comunicación
 
-El protocolo de comunicaciones a emplear transmite tres elementos de información relevantes para el sistema: la posición del motor de pasos en todo instante de tiempo, el valor PWM de 10 bits correspondiente a la duración del eco de ultrasonido, y el valor de 12 bits del ADC proveniente del sensor IR:
+El protocolo de comunicaciones a emplear transmite tres elementos de información relevantes para el sistema: la posición del motor de pasos en todo instante de tiempo, el valor 9 bits correspondiente a la duración del eco de ultrasonido, y el valor de 12 bits del ADC proveniente del sensor IR:
 
 Se muestra a continuación el diagrama del protocolo de comunicación a utilizar:
 
@@ -43,7 +43,7 @@ Se muestra a continuación el diagrama del protocolo de comunicación a utilizar
 
 Como se puede apreciar en la figura X, el dato a transmitir hacia la PC consta de 4 bytes, el cual se transmite en paquetes de 1 byte. El encabezado del protocolo de comunicación a utilizar se basa en la presencia de dos 0 al inicio del paquete para indicar que es el primero del grupo o un 1 para indicar que no lo es. La existencia de 2 bits de encabezado en el primer segmento se debe a que no son necesarios más bits para garantizar la correcta transmisión de los datos, por lo cual se asignó el sobrante al encabezado.
 
-Se asignaron 6 bits para medir la posición angular del motor debido a que como el motor de paso es de 42 pasos y se tiene una restricción angular hasta los 270º, la cantidad máxima de pasos que el motor puede tomar son 63 pasos (en el caso de medios pasos), por lo que el uso de 6 bits es suficiente para contarlos todos. Por otra parte, para el sensor ultrasonido se asignaron 10 bits debido a que es la resolución de la señal de PWM. En el caso de los bits asignados para el sensor infrarrojo, se eligieron 12 debido a que la resolución máxima del DAC del microcontrolador son 12 bits, por lo que añadir más bits no haría diferencia alguna.
+Se asignaron 6 bits para medir la posición angular del motor debido a que como el motor de paso es de 42 pasos y se tiene una restricción angular hasta los 270º, la cantidad máxima de pasos que el motor puede tomar son 63 pasos (en el caso de medios pasos), por lo que el uso de 6 bits es suficiente para contarlos todos. Por otra parte, para el sensor ultrasonido se asignaron 9 bits, suficiente resolución para representar el ancho del pulso: brinda 70us de resolución y el mínimo ancho es de 88us. En el caso de los bits asignados para el sensor infrarrojo, se eligieron 12 debido a que la resolución máxima del DAC del microcontrolador son 12 bits, por lo que añadir más bits no haría diferencia alguna.
 
 ### Interfaz gráfica para la visualización de los datos
 
