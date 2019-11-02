@@ -1,4 +1,7 @@
+Se construyó el circuito de regulación y acondicionamiento de señales, el cual se implementó en un protoboard. El circuito hecho se muestra a continuación:
 
+![Circuito](parte_I/informe/images/montaje_II.png)
+*Figura X. Circuito de regulación y acondicionamiento*
 
 
 
