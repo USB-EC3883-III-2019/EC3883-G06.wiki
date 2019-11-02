@@ -1,3 +1,5 @@
+## Procedimiento experimental
+
 Luego de haber implementado el proyecto se realizaron las siguientes pruebas para comprobar el funcionamiento del SOLINDAR:
 
 - Se realizó el mapeo del entorno solo mediante el sonar, se comprobó que se graficara el entorno en la interfaz y que los indicadores de posición y distancia mostraran correctamente las respectivas medidas.
