@@ -8,7 +8,7 @@
 
 * Thomsom Airpax Mechatronics, "Stepper Motor Technology", Stepper Motor datasheet.
 
-* Pineda, S. "EL SITEMA LiDAR APLICADO A LA GEOMATICA, GENERANDO MODELOS DIGITALES DE ELEVACION (MDE)". Disponible en: http://www.ptolomeo.unam.mx:8080/jspui/bitstream/132.248.52.100/4073/1/TESIS.pdf
+* Pineda, S. "EL SISTEMA LiDAR APLICADO A LA GEOMATICA, GENERANDO MODELOS DIGITALES DE ELEVACION (MDE)". Disponible en: http://www.ptolomeo.unam.mx:8080/jspui/bitstream/132.248.52.100/4073/1/TESIS.pdf
 
 * Wikipedia. "Sensor Fusion". Disponible en: https://en.wikipedia.org/wiki/Sensor_fusion
 
