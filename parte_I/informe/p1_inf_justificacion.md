@@ -7,5 +7,5 @@
 
 
 
-[Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_inf_requerimientos_tecnicos.md)  
+[Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_inf_requerimientos_tecnicos)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)
