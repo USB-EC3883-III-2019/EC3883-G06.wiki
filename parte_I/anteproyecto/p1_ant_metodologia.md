@@ -7,7 +7,7 @@
   La interconexión de todos estos elementos a nivel de hardware se puede apreciar a continuación:
 
 ![Diagrama de conexión](parte_I/anteproyecto/images/DiagramaConexion.png)
-*Figura X. Diagrama de conexión del sistema SOLINDAR*
+*Figura 1. Diagrama de conexión del sistema SOLINDAR*
 
 Como se puede apreciar el microcontrolador se encarga de controlar el motor de paso y el trigger del sensor de sonido, y de procesar las señales de ambos sensores para luego enviar la información digitalizada y procesada a través del módulo bluetooth hacia la computadora, la cual mostrara la información del mapeo del entorno al usuario a través de una interfaz gráfica.
 
@@ -33,6 +33,7 @@ Para ambos sensores se emplearán circuitos de acondicionamiento para adecuar su
 Luego de obtener digitalmente ambas señales, se dará la opción de acitvar o no (mediante la interfaz gráfica) un filtro digital, el cual consistirá básicamente en obtener el promedio de las muestras recibidas.
 
 ![Estructura firmware](parte_I/anteproyecto/images/Estructura_firmware.png)
+*Figura 2. Estructura del firmware*
 
 ### Protocolo de comunicación
 
@@ -41,9 +42,9 @@ El protocolo de comunicaciones a emplear transmite tres elementos de informació
 Se muestra a continuación el diagrama del protocolo de comunicación a utilizar:
 
 ![Diagrama de Protocolo de comunicación](parte_I/anteproyecto/images/ProtocoloCom.png)
-*Figura X. Protocolo de comunicación*
+*Figura 3. Protocolo de comunicación*
 
-Como se puede apreciar en la figura X, el dato a transmitir hacia la PC consta de 4 bytes, el cual se transmite en paquetes de 1 byte. El encabezado del protocolo de comunicación a utilizar se basa en la presencia de dos 0 al inicio del paquete para indicar que es el primero del grupo o un 1 para indicar que no lo es. La existencia de 2 bits de encabezado en el primer segmento se debe a que no son necesarios más bits para garantizar la correcta transmisión de los datos, por lo cual se asignó el sobrante al encabezado.
+Como se puede apreciar en la figura 3, el dato a transmitir hacia la PC consta de 4 bytes, el cual se transmite en paquetes de 1 byte. El encabezado del protocolo de comunicación a utilizar se basa en la presencia de dos 0 al inicio del paquete para indicar que es el primero del grupo o un 1 para indicar que no lo es. La existencia de 2 bits de encabezado en el primer segmento se debe a que no son necesarios más bits para garantizar la correcta transmisión de los datos, por lo cual se asignó el sobrante al encabezado.
 
 Se asignaron 6 bits para medir la posición angular del motor debido a que como el motor de paso es de 42 pasos y se tiene una restricción angular hasta los 270º, la cantidad máxima de pasos que el motor puede tomar son 63 pasos (en el caso de medios pasos), por lo que el uso de 6 bits es suficiente para contarlos todos. Por otra parte, para el sensor ultrasonido se asignaron 9 bits, suficiente resolución para representar el ancho del pulso: brinda 70us de resolución y el mínimo ancho es de 88us. En el caso de los bits asignados para el sensor infrarrojo, se eligieron 12 debido a que la resolución máxima del DAC del microcontrolador son 12 bits, por lo que añadir más bits no haría diferencia alguna.
 
@@ -56,7 +57,7 @@ El prototipo de la interfaz consiste en ubicar en la región superior de la inte
 A continuación se muestra un prototipo de la interfaz gráfica:
 
 ![Interfaz Gráfica](parte_I/anteproyecto/images/Interfaz.PNG)<br>
-*Figura X. Prototipo para la interfaz gráfica*
+*Figura 4. Prototipo para la interfaz gráfica*
 
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_ant_recursos_disponibles)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)
