@@ -12,16 +12,16 @@
     - Salida analógica.
     - Diagrama de bloques.
       ![Diagrama de bloques IR](parte_I/informe/images/IR_sensor_block_diagram.PNG)
-       Figura X.
+       *Figura X.*
     - Voltaje de salida en función de la distancia.
       ![Salida IR](parte_I/informe/images/IR_sensor_graph.PNG)
-       Figura X.
+       *Figura X.*
     - Linealidad de la medida.
       ![Linealidad IR](parte_I/informe/images/IR_distance.PNG)
-       Figura X.
+       *Figura X.*
     - Circuito de acondicionamiento: en este caso se empleó un simple filtro pasabajo pasivo con frecuencia de corte de 20 Hz, así como un buffer en la salida de este. Esto permite filtrar el ruido de alta frecuencia y evitar problemas de aliasing en la adquisición.
       ![Filter IR](parte_I/informe/images/lidar_circuit.jpg)
-       Figura X.
+       *Figura X.*
 
   - Sensor de ultrasonido:
     - Rango de 3cm a 3m.
@@ -31,22 +31,21 @@
     - Salida PWM TTL.
     - Diagrama de bloques:
       ![Pinout](parte_I/informe/images/US_pinout.PNG)
-       Figura X.    
+       *Figura X.*    
     - Diagrama de timing:
       ![Timing](parte_I/informe/images/US_timing.PNG)
-       Figura X.
+       *Figura X.*
     - Circuito de acondicionamiento: para este caso se empleó un simple divisor de tensión para hacer compatible la salida de 5V del sensor con la entrada digital de 3V del microcontrolador.
     - Motor y driver:
       - Motor de 42 pasos.
       - Alimentación de 5V.
       - Emplea driver ULN2064.
       - Secuencia de pasos
-
         ![Secuencia de pasos](parte_I/informe/images/motor_sequence.PNG)
-         Figura X.
+         *Figura X.*
       - Circuito de potencia: a continuación se presenta el esquemático de conexión del motor y el driver.
-        ![Driver](parte_I/informe/images/motor_driver.PNG)
-         Figura X.
+        ![Driver](parte_I/informe/images/motor_driver.PNG)        
+         *Figura X.*
 
    Adicionalmente se emplea un regulador de 5V para alimentar la circuitería y el motor.
 
@@ -58,7 +57,8 @@
    El motor se controla mediante cuatro pines digitales del microcontrolador, los cuales emulan la secuencia de medios pasos mostrados en la etapa anterior. El patrón de los ocho medios pasos son almacenados en un arreglo booleano bidimensional, de modo que mediante un contador es posible referenciar la configuración necesaria en un instante dado. Debido a que se desea un recorrido de 270° con retorno, se tiene un contador que se incrementa hasta 63 medios pasos, luego se decrementa hasta cero y se repite la secuencia. El módulo de dicho contador (%) por 8 representa la referencia en el arreglo que contiene la correcta  configuración de los pines que controlan el motor en un instante dado.
 
    ![code_seq](parte_I/informe/images/code_seq.PNG)
-    Figura X: Arreglo con el patrón de los 8 medios pasos.
+
+    *Figura X: Arreglo con el patrón de los 8 medios pasos.*
 
 - **Lidar:**
   El lidar no requiere señal de control alguna, ya que el mismo actualiza su salida análogica automáticamente cada 30ms aproximadamente, de modo que simplemente es necesario tomar una medida en intervalos de tiempo iguales o superiores a 30 ms. Efectivamente, esto se realiza mediante una interrupción tipo timer y el módulo ADC (transformador análogico-digital) en el microcontrolador. Cada vez que se genera una interrupción (30ms), se solicita una conversión al ADC y se obtiene la medición de este transductor.
@@ -72,7 +72,7 @@
   La comunicación emplea un entramado descrito por el siguiente diagrama.
 
   ![Com protocol](parte_I/informe/images/Com_Prot_Final.png)
-  Figura X: Protocolo de entramado.
+  *Figura X: Protocolo de entramado.*
 
   En el diagrama de entramado es posible observar la los espacios asignados al sonar (9 bits), al lidar (12 bits), la posición del motor (6 bits) y el estado del filtro (1 bit). Este protocolo se emplea tanto en el microcontrolador para codificar como el programa de alto nivel para decodificar la data. La información es transmitida en bloques de 4 bytes, únicamente cuando las condiciones están dadas. Dichas condiciones corresponden al estado del motor y transductores. Cada uno tiene un flag para indicar que el motor fue movido y las medidas fueron tomadas y filtradas exitósamente. Una vez todos los flags están en high, se procede a enviar el bloque y limpiar los flags.
 
@@ -87,11 +87,6 @@
   La interfaz igualmente escoger el mapa 2D a generar según el transductor así como escoger un rango de distancias a presentar. Asimismo indica la posición y medición actual para cada sensor. A continuación se presenta la misma.
 
   ![Interfaz](parte_I/informe/images/Mapeo_Escala.png)
-
-
-
-
-
 
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_inf_procedimiento_experimental)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)   

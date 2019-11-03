@@ -18,6 +18,20 @@ En primer lugar, en la figura 2 se puede apreciar el diseño final de la interfa
 
 En cuanto al comportamiento del sonar, las medidas reportadas por el mismo fueron coherentes con las distancias a las cuales fueron puestos los obstáculos. Además, los indicadore de posición y distancia reportada por el sonar se comportaron de la manera esperada.
 
+### Caracterización de los sensores.
+
+- **Lidar:** se tomaron diversas medidas y se construyó un modelo no lineal que relaciona la medida obtenida con la distancia real del objeto. Se halló una relación lineal entre la distancia del objeto y el inverso del valor medido (entero del ADC). A continuación se presenta la curva de ajuste obtenida.
+
+![Lidar carac](parte_I/informe/images/lidar_carac.PNG)
+*Figura X.*
+
+- **Sonar:** se pudo comprobar que existe una relación lineal entre la medida obtenida (entero que representa el ancho del pulso) y la distancia del objeto. Para este caso en particular se tiene que: distancia (cm) = 1.0468*(valor medido).
+
+- **Varianzas:** se calcularon diversas medidas para caracterizar las varianzas de los sensores. Los resultados indican una varianza constante con la distancia para el sonar de 0.4893 cm2. Por otro lado, el lidar presenta una varianza con dependencia cuadrática con la distancia, cuya curva de ajuste se puede apreciar en la gráfica siguiente.
+
+![Var carac](parte_I/informe/images/var_carac.PNG)
+*Figura X.*
+
 ### Lidar
 
 Prosiguiendo con el lidar, se puede observar en la siguiente imagen un mapeo de prueba utilizando solamente el lidar:
@@ -75,4 +89,3 @@ Como se puede apreciar en la figura 8, el log muestra el estado del filtro y las
 
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_inf_conclusiones)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)   
-
