@@ -68,6 +68,7 @@ En la figura 7 se puede observar el mapeo del entorno para una escala con una di
 Se muestra a continuación un ejemplo de log hecha por la aplicación:
 
 ![Log](parte_I/informe/images/Log.png)
+
 *Figura 8. Log para un obstáculo ubicado en D = 5 cm*
 
 Como se puede apreciar en la figura 8, el log muestra el estado del filtro y las mediciones de posición y distancia para cada modo de operación. Como el log fue programado para que guardara la información en formato .csv, esta información puede ser abierta fácilmente en excel para realizar cálculos de manera rápida. En resumen, la implementación del log resultó tal como era esperado.
