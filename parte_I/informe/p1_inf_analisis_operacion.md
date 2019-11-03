@@ -41,6 +41,7 @@
       - Alimentación de 5V.
       - Emplea driver ULN2064.
       - Secuencia de pasos
+
         ![Secuencia de pasos](parte_I/informe/images/motor_sequence.PNG)
          Figura X.
       - Circuito de potencia: a continuación se presenta el esquemático de conexión del motor y el driver.
@@ -55,6 +56,7 @@
 
    - **Motor:**
    El motor se controla mediante cuatro pines digitales del microcontrolador, los cuales emulan la secuencia de medios pasos mostrados en la etapa anterior. El patrón de los ocho medios pasos son almacenados en un arreglo booleano bidimensional, de modo que mediante un contador es posible referenciar la configuración necesaria en un instante dado. Debido a que se desea un recorrido de 270° con retorno, se tiene un contador que se incrementa hasta 63 medios pasos, luego se decrementa hasta cero y se repite la secuencia. El módulo de dicho contador (%) por 8 representa la referencia en el arreglo que contiene la correcta  configuración de los pines que controlan el motor en un instante dado.
+
    ![code_seq](parte_I/informe/images/code_seq.PNG)
     Figura X: Arreglo con el patrón de los 8 medios pasos.
 
@@ -69,10 +71,26 @@
 - **Comunicación:**
   La comunicación emplea un entramado descrito por el siguiente diagrama.
 
+  ![Com protocol](parte_I/informe/images/Com_Prot_Final.png)
+  Figura X: Protocolo de entramado.
 
-
+  En el diagrama de entramado es posible observar la los espacios asignados al sonar (9 bits), al lidar (12 bits), la posición del motor (6 bits) y el estado del filtro (1 bit). Este protocolo se emplea tanto en el microcontrolador para codificar como el programa de alto nivel para decodificar la data. La información es transmitida en bloques de 4 bytes, únicamente cuando las condiciones están dadas. Dichas condiciones corresponden al estado del motor y transductores. Cada uno tiene un flag para indicar que el motor fue movido y las medidas fueron tomadas y filtradas exitósamente. Una vez todos los flags están en high, se procede a enviar el bloque y limpiar los flags.
 
 ### Recepción, registro y presentación.
+
+  En esta etapa la información es recibida, decodificada, almacenada en un log, y presentada en tiempo real mediante una intefaz con el usuario. La interfaz permite mostrar el mapa 2D generado por cada transductor así como una fusión de ambos. La fusión mezcla los rangos de ambos sensores, de modo que escoge un sensor cuando el otro está fuera de rango. Cuando la medida está dentro del rango de ambos sensores, el valor fusionado se define mediante una suma pesada de ambas mediciones. Los coeficientes de dicha suma pesada se determinan mediante las varianzas de cada sensor, mediante la siguiente ecuación.
+
+  ![Fusion eq 1](parte_I/informe/images/fusion_eq1.PNG), ![Fusion eq 2](parte_I/informe/images/fusion_eq2.PNG)
+
+  De este modo, el sensor con menor varianza posee un mayor peso en el valor fusionado. El sonar presenta una varianza constante en todo el rango de medición, sin embargo el lidar debido a su no linealidad presenta una varinza variable proporcional al cuadrado de la distancia. Todos estos valores fueron caracterizados con el fin de obtener la fusión más idónea.
+
+  La interfaz igualmente escoger el mapa 2D a generar según el transductor así como escoger un rango de distancias a presentar. Asimismo indica la posición y medición actual para cada sensor. A continuación se presenta la misma.
+
+  ![Interfaz](parte_I/informe/images/Mapeo_Escala.png)
+
+
+
+
 
 
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_inf_procedimiento_experimental)  
