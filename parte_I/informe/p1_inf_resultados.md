@@ -63,6 +63,15 @@ Se implementaron 2 cambios de escala, los cuales muestran la gráfica con una di
 
 En la figura 7 se puede observar el mapeo del entorno para una escala con una distancia máxima de 300 cm, la cual es la distancia máxima efectiva para el Sonar. Las medidas reportadas fueron coherentes con las distancias a las cuales se ubicaban los obstáculos, por lo que se considera exitosa la implementación.
 
+### Log
+
+Se muestra a continuación un ejemplo de log hecha por la aplicación:
+
+![Log](parte_I/informe/images/Log.png)
+*Figura 8. Log para un obstáculo ubicado en D = 5 cm*
+
+Como se puede apreciar en la figura 8, el log muestra el estado del filtro y las mediciones de posición y distancia para cada modo de operación. Como el log fue programado para que guardara la información en formato .csv, esta información puede ser abierta fácilmente en excel para realizar cálculos de manera rápida. En resumen, la implementación del log resultó tal como era esperado.
+
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_inf_conclusiones)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)   
 
