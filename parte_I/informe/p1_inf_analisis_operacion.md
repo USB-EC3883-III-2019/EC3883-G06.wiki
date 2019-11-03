@@ -11,17 +11,17 @@
     - Alimentación de 4.5V a 5.5V.
     - Salida analógica.
     - Diagrama de bloques.
-      ![Diagrama de bloques IR](parte_I/informe/images/IR_sensor_block_diagram.PNG)
-       *Figura 2.*
+    ![Diagrama de bloques IR](parte_I/informe/images/IR_sensor_block_diagram.PNG)
+     *Figura 2.*
     - Voltaje de salida en función de la distancia.
-      ![Salida IR](parte_I/informe/images/IR_sensor_graph.PNG)
-       *Figura 3.*
+    ![Salida IR](parte_I/informe/images/IR_sensor_graph.PNG)
+     *Figura 3.*
     - Linealidad de la medida.
-      ![Linealidad IR](parte_I/informe/images/IR_distance.PNG)
-       *Figura 4.*
+    ![Linealidad IR](parte_I/informe/images/IR_distance.PNG)
+     *Figura 4.*
     - Circuito de acondicionamiento: en este caso se empleó un simple filtro pasabajo pasivo con frecuencia de corte de 20 Hz, así como un buffer en la salida de este. Esto permite filtrar el ruido de alta frecuencia y evitar problemas de aliasing en la adquisición.
-      ![Filter IR](parte_I/informe/images/lidar_circuit.jpg)
-       *Figura 5.*
+    ![Filter IR](parte_I/informe/images/lidar_circuit.jpg)
+     *Figura 5.*
 
   - Sensor de ultrasonido:
     - Rango de 3cm a 3m.
@@ -30,11 +30,11 @@
     - Trigger de 10us.
     - Salida PWM TTL.
     - Diagrama de bloques:
-      ![Pinout](parte_I/informe/images/US_pinout.PNG)
-       *Figura 6.*    
+    ![Pinout](parte_I/informe/images/US_pinout.PNG)
+     *Figura 6.*    
     - Diagrama de timing:
-      ![Timing](parte_I/informe/images/US_timing.PNG)
-       *Figura 7.*
+    ![Timing](parte_I/informe/images/US_timing.PNG)
+     *Figura 7.*
     - Circuito de acondicionamiento: para este caso se empleó un simple divisor de tensión para hacer compatible la salida de 5V del sensor con la entrada digital de 3V del microcontrolador.
     - Motor y driver:
       - Motor de 42 pasos.
