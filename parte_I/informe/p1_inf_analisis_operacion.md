@@ -12,12 +12,16 @@
     - Salida analógica.
     - Diagrama de bloques.
       ![Diagrama de bloques IR](parte_I/informe/images/IR_sensor_block_diagram.PNG)
+       Figura X.
     - Voltaje de salida en función de la distancia.
       ![Salida IR](parte_I/informe/images/IR_sensor_graph.PNG)
+       Figura X.
     - Linealidad de la medida.
       ![Linealidad IR](parte_I/informe/images/IR_distance.PNG)
+       Figura X.
     - Circuito de acondicionamiento: en este caso se empleó un simple filtro pasabajo pasivo con frecuencia de corte de 20 Hz, así como un buffer en la salida de este. Esto permite filtrar el ruido de alta frecuencia y evitar problemas de aliasing en la adquisición.
       ![Filter IR](parte_I/informe/images/lidar_circuit.jpg)
+       Figura X.
 
   - Sensor de ultrasonido:
     - Rango de 3cm a 3m.
@@ -26,9 +30,11 @@
     - Trigger de 10us.
     - Salida PWM TTL.
     - Diagrama de bloques:
-      ![Pinout](parte_I/informe/images/US_pinout.PNG)    
+      ![Pinout](parte_I/informe/images/US_pinout.PNG)
+       Figura X.    
     - Diagrama de timing:
       ![Timing](parte_I/informe/images/US_timing.PNG)
+       Figura X.
     - Circuito de acondicionamiento: para este caso se empleó un simple divisor de tensión para hacer compatible la salida de 5V del sensor con la entrada digital de 3V del microcontrolador.
     - Motor y driver:
       - Motor de 42 pasos.
@@ -36,12 +42,34 @@
       - Emplea driver ULN2064.
       - Secuencia de pasos
         ![Secuencia de pasos](parte_I/informe/images/motor_sequence.PNG)
+         Figura X.
       - Circuito de potencia: a continuación se presenta el esquemático de conexión del motor y el driver.
         ![Driver](parte_I/informe/images/motor_driver.PNG)
+         Figura X.
 
    Adicionalmente se emplea un regulador de 5V para alimentar la circuitería y el motor.
 
 ### Control, adquisición, procesamiento y transmisión.
+
+   Esta genera las señales eléctricas necesarias para controlar el motor de pasos y los transductores, adquiere las mediciones obtenidas, las procesa mediante un filtro y transmite la información relevante a un computador mediante una conexión RS232.
+
+   - **Motor:**
+   El motor se controla mediante cuatro pines digitales del microcontrolador, los cuales emulan la secuencia de medios pasos mostrados en la etapa anterior. El patrón de los ocho medios pasos son almacenados en un arreglo booleano bidimensional, de modo que mediante un contador es posible referenciar la configuración necesaria en un instante dado. Debido a que se desea un recorrido de 270° con retorno, se tiene un contador que se incrementa hasta 63 medios pasos, luego se decrementa hasta cero y se repite la secuencia. El módulo de dicho contador (%) por 8 representa la referencia en el arreglo que contiene la correcta  configuración de los pines que controlan el motor en un instante dado.
+   ![code_seq](parte_I/informe/images/code_seq.PNG)
+    Figura X: Arreglo con el patrón de los 8 medios pasos.
+
+- **Lidar:**
+  El lidar no requiere señal de control alguna, ya que el mismo actualiza su salida análogica automáticamente cada 30ms aproximadamente, de modo que simplemente es necesario tomar una medida en intervalos de tiempo iguales o superiores a 30 ms. Efectivamente, esto se realiza mediante una interrupción tipo timer y el módulo ADC (transformador análogico-digital) en el microcontrolador. Cada vez que se genera una interrupción (30ms), se solicita una conversión al ADC y se obtiene la medición de este transductor.
+
+- **Sonar:**
+  El manejo del sonar a nivel de firmware es un poco más complejo ya que este requiere de un trigger para iniciar una medición. Dicha medición puede tardar tanto como 36ms (objetivo fuera de alcance). De modo que para manejar al máximo la capacidad del microcontrolador, se genera un trigger en un tiempo de alrededor 250us y posteriormente el resultado se obtiene mediante una interrupción. El valor de interés consiste en el ancho del pulso de salida posterior al trigger. Este valor se obtiene mediante un pin digital sensible a interrupciones dadas por transiciones positivas y negativas de la señal. Después de cada transmisión positiva se inicia un contador, y en la transición negativa se lee el valor acumulado. De este modo, solo gasta tiempo de procesamiento cuando ocurren las interrupciones.
+
+- **Filtro:**
+   Debido a la naturaleza de las señales obtenidas, es posible obtener resultados óptimos simplemente mediante un promedio de varias mediciones de los transductores para una posición dada. De este modo, se define una variable como la cantidad de mediciones a realizar y otra como un contador que indica las mediciones realizadas en el instante actual. Por otro lado, se tiene un acumulador para cada medida, los cuales inicia en cero. El programa toma tantas medidas como el valor máximo indique, sumando todos los valores obtenidos en los acumuladores respectivos. Cuando se llega a la cantidad de medidas deseadas, el valor de cada acumulador es dividido por la cantidad de medidas y su resultado guardado en el registro del valor actual de cada medición. Finalmente, los contadores y acumuladores se resetean.
+- **Comunicación:**
+  La comunicación emplea un entramado descrito por el siguiente diagrama.
+
+
 
 
 ### Recepción, registro y presentación.
