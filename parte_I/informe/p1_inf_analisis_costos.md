@@ -19,7 +19,7 @@ Se muestra a continuación el presupuesto estimado para construir el proyecto:
 | **Stepper Motor** | **1** | **SparkFun Electr.** | **8.1$** | **Digikey.com** |
 | **Sensor infrarrojo** | **1** | **Sharp/Socle Tech.** | **11.18$** | **Digikey.com** |
 | **Sensor ultrasonido** | **1** | **Texas Instruments** | **2.71$** | **Digikey.com** |
-|  |  | **Total** | **71.5$** |  |
+|  |  | **Total** | **74.31$** |  |
 
 Cabe destacar que los precios mostrados son precios para compra al menor. Si se planea masificar el producto el presupuesto para cada dispositivo sería notablemente menor al presentado.
 
