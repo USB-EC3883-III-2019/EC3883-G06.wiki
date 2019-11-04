@@ -1,6 +1,6 @@
 ## Conclusiones
 
-El circuito de regulación y acondicionamiento funcionó tal como era esperado, por lo que se puede considerar que el diseño fue exitoso. Además el control del motor con el microcontrolador utilizado fue exitoso, por lo que la implementación del programa de control fue asimismo exitosa.
+El circuito de regulación y acondicionamiento funcionó tal como era esperado, por lo que se puede considerar que el diseño fue exitoso. Además, el control del motor con el microcontrolador utilizado fue efectivo, por lo que la implementación del programa de control fue asimismo exitosa.
 
 Los sensores sonar y lidar se comportaron tal como era esperado y conseguían mapear con diferente precisión los obstáculos en el entorno. En algunos casos la medida reportada por uno de los sensores resultaba más exacta que la reportada por el otro, tal como estaba previsto.
 
