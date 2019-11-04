@@ -15,6 +15,7 @@ Se muestra a continuación el presupuesto estimado para construir el proyecto:
 | **LM294OCF** | **1** | **ON Semiconductor** | **1.82$** | **Digikey.com** |
 | **DEMOQE128** | **1** | **Freescale** | **45$** | **Ebay.com** |
 | **LM324** | **1** | **Texas Instruments** | **0.39$** | **Digikey.com** |
+| **ULN2064B** | **1** | **STMicroelectronics** | **2.81$** | **Digikey.com** |
 | **Stepper Motor** | **1** | **SparkFun Electr.** | **8.1$** | **Digikey.com** |
 | **Sensor infrarrojo** | **1** | **Sharp/Socle Tech.** | **11.18$** | **Digikey.com** |
 | **Sensor ultrasonido** | **1** | **Texas Instruments** | **2.71$** | **Digikey.com** |
