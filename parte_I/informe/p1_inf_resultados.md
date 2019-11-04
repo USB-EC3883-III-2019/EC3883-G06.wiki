@@ -45,7 +45,7 @@ Como se puede apreciar en la imagen 17, el mapeo del entorno mediante el lidar r
 
 Al realizar los ajustes de la varianza se determinó que la varianza del sonar se podía ajustar con una constante, mientras que la varianza del lidar se podia ajustar con un polinomio de grado 2. Por esta razón, a cortas distancias la varianza del lidar es la menor y el algoritmo de fusión asigna un mayor peso al lidar, mientras que a largas distancias la varianza del sonar es mucho menor que la del lidar, por lo cual se asigna un peso mayor a la medida del sonar. El resultado de aplicar el algoritmo de fusión al mapera el entorno se muestra a continuación:
 
-![Fusión](parte_I/informe/images/Mapeo_Fusión.png)
+![Fusión](parte_I/informe/images/Mapeo_Fusion.png)
 *Figura 18. Mapeo del entorno mediante el algoritmo de fusión*
 
 Al ver la figura 18 se puede observar la medición del algoritmo de fusión. Al variarse las distancias se observó como el peso de las medidas de los sensores variaban tal como era lo esperado. Asimismo, el indicador de distancia se comportó de la manera prevista.
