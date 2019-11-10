@@ -42,6 +42,7 @@ Para ambos sensores se emplearán circuitos de acondicionamiento para adecuar su
 Para esto se empleará el módulo de comunicación serial asíncrono master-slave del microcontrolador. Esto permitirá condificar la información deseada en bits, siendo necesario asegurar un canal estable mediante los transceivers infrarrojos. La conexión master-slave se muestra en la próxima figura, siendo en este caso substituido los cables por enlaces infrarrojos. Cabe destacar que en un determinado instante solo se mantendrá activa una conexión master-slave ya que solo un par TX-RX puede estar alineado físicamente.
 
 ![Conexion serial master-slave](parte_II/anteproyecto/images/serial_com.PNG)
+
 *Figura x. Conexión Master-Slave entre microcontroladores.*
 
 
