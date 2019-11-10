@@ -50,7 +50,7 @@ Para esto se empleará el módulo de comunicación serial asíncrono master-slav
 
 La interfaz gráfica sera programada en el lenguaje _python_, usando la librería _PyQt_. Esta librería trata cada elemento de la interfaz como _Widget_, los cuales se asignan a una porción de la ventana de la aplicación y cumplen una determinada función. Este enfoque permite un intuitivo desarrollo de la aplicación, facilitando su realización.
 
-![Interfaz en PyQt](parte_II/anteproyecto/images/Interface.PNG)
+![Interfaz en PyQt](parte_II/anteproyecto/images/Interface.png)
 
 *Figura x. Prototipo para la interfaz gráfica*
 
