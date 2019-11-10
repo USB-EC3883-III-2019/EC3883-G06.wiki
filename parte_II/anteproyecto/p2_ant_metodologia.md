@@ -18,6 +18,38 @@ En la siguiente imagen se muestra el esquema del protocolo de comunicación a ut
 
 Al igual que se puede observar en la figura 2, el protocolo de comunicación consiste en 4 bytes, en los cuales será envíado el mensaje en los dos primeros bytes y las zonas en los bytes 3 y 4. La zona 1 solo será enviada desde la PC hacia el microcontrolador maestro (para indicarle la primera zona adonde se debe enviar el mensaje), por lo que no será enviada al resto de los microcontroladores. La zona 1 será sustuida por ceros una vez el microcontrolador detecte la zona a la cual debe enviar el mensaje. Es importante aclarar que los encabezados fueron escogidos de esa manera para evitar problemas de sincronización a nivel de capa física una vez que se envíe la señal a través del infrarrojo.
 
+### Circuitos de acondicionamiento.
+
+  Los detalles de los circuitos de acondicionamiento aun están por definirse. Sin embargo, se plantea lo siguiente:
+
+  - **Acondicionamiento para el sensor IR:**  se requerirá filtrar la señal con una frecuencia de corte de 10Hz, lo cual se puede implementar mediante un filtro pasabajo pasivo y un seguidor de voltaje con OpAm.
+  - **Acondicionamiento para el sensor de ultrasonido**: debido a que la salida es TTL 5V, es necesario atenuar la señal hasta 3V. Esto se puede lograr mediante un simple divisor de voltaje.
+  - **Acondicionamiento transmisor IR**:
+  - **Acondicionamiento receptor IR**:
+
+### Estructura del firmware.
+
+-  **Medición de la posición angular del motor de paso**
+
+Para medir la posición angular del motor de paso se empleará un contador, el cual se incrementará cada vez que el microcontrolador le dé la señal al motor de paso de ir al siguiente paso. Luego sabiendo el recorrido angular de cada paso se calculará la posición angular relativa del motor con respecto a una línea de referencia. En el caso de que se requiera cambiar la referencia, simplemente se cambiará el lugar de la línea de referencia al lugar deseado, se moverá el motor hasta esa posición y se le hará _reset_ al contador del microcontrolador.
+
+- **Medición y procesamiento de las señales provenientes de los transductores de distancia**
+
+Para ambos sensores se emplearán circuitos de acondicionamiento para adecuar su señal de salida al microcontrolador. En el caso del sensor infrarrojo, su señal irá al DAC del microcontrolador para su digitalización, mientras que en el caso del sensor ultrasonido irá a la entrada digital del microcontrolador por ser ya una señal digital.
+
+- **Recepción y transmisión por infrarrojo:**
+
+Para esto se empleará el módulo de comunicación serial asíncrono master-slave del microcontrolador. Esto permitirá condificar la información deseada en bits, siendo necesario asegurar un canal estable mediante los transceivers infrarrojos. La conexión master-slave se muestra en la próxima figura, siendo en este caso substituido los cables por enlaces infrarrojos. Cabe destacar que en un determinado instante solo se mantendrá activa una conexión master-slave ya que solo un par TX-RX puede estar alineado físicamente.
+
+![Conexion serial master-slave](parte_II/anteproyecto/images/com_serial.PNG)
+*Figura x. Conexión Master-Slave entre microcontroladores.*
+
+
+### Interfaz gráfica para la visualización de los datos
+
+La interfaz gráfica sera programada en el lenguaje _python_, usando la librería _PyQt_. Esta librería trata cada elemento de la interfaz como _Widget_, los cuales se asignan a una porción de la ventana de la aplicación y cumplen una determinada función. Este enfoque permite un intuitivo desarrollo de la aplicación, facilitando su realización.
+
+*Figura x. Prototipo para la interfaz gráfica*
 
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p2_ant_recursos_disponibles)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)
