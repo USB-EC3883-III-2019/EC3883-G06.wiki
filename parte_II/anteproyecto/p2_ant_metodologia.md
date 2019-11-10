@@ -50,7 +50,11 @@ Para esto se empleará el módulo de comunicación serial asíncrono master-slav
 
 La interfaz gráfica sera programada en el lenguaje _python_, usando la librería _PyQt_. Esta librería trata cada elemento de la interfaz como _Widget_, los cuales se asignan a una porción de la ventana de la aplicación y cumplen una determinada función. Este enfoque permite un intuitivo desarrollo de la aplicación, facilitando su realización.
 
+![Interfaz en PyQt](parte_II/anteproyecto/images/Interface.PNG)
+
 *Figura x. Prototipo para la interfaz gráfica*
+
+Como se puede observar en el prototipo de interfaz gráfica se tienen dos "Displays" en los que se mostrarán el mensaje que será enviado y el mensaje que se ha recibido. Además, exite una sección para elegir el modo de operación y otra para designar las zonas a las cuales enviará el mensaje cada una de las torres. Por último, se colocó un botón que debe ser presionado para enviar el mensaje.
 
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p2_ant_recursos_disponibles)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)
