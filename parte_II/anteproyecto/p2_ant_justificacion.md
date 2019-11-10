@@ -4,3 +4,5 @@ En la actualidad el uso de redes de comunicaciones ha sufrido un incesante creci
 
 El proyecto propuesto pretende simular una red de comunicación, en la cual el método de transmisión sea mediante luz infrarroja, con el propósito de evaluar la factibilidad de un sistema de comunicación usando este rango de longitud de ondas.
 
+[Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p2_ant_requerimientos)  
+[Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)

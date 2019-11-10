@@ -10,3 +10,6 @@
   - Implementar emisores y receptores infrarrojos con sus respectivos circuitos de acondicionamiento.  
   - Implementar transductores para determinar la distancia al objetivo (lidar y sonar) con sus respectivos circuitos de acondicionamiento.
   - Desarrollar un firmware que ejecute las tareas requeridas mediante una máquina de estados.
+
+[Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p2_ant_justificacion)  
+[Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)
