@@ -22,7 +22,7 @@ Al igual que se puede observar en la figura 2, el protocolo de comunicación con
 
 En la siguiente figura se muestra el esquema de conexión de todos los componentes del proyecto:
 
-![Esquema de conexión](parte_II/anteproyecto/images/Esquema_de_Conexion.png)
+![Esquema de conexión](parte_II/anteproyecto/images/Esquema_de_conexion.png)
 *Figura 3. Esquema de conexión*
 
 ### Circuitos de acondicionamiento.
