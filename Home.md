@@ -26,7 +26,7 @@
     - [Análisis de costos](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_inf_analisis_costos)
     - [Referencias](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_inf_referencias)
 
-- Parte II: Por definir
+- Parte II: Sistema de comunicación infrarroja multizonas.
   - Anteproyecto.
     - [Objetivos](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p2_ant_objetivos)
     - [Justificación](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p2_ant_justificacion)
