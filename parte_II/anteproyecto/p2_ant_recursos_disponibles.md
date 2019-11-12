@@ -6,11 +6,14 @@
     - Alimentación: 2.5 - 5.5 V, 3mA
     - Potencia: 10mW.
   - Diagrama de bloques:
-    ![Diagrama de bloques IR](parte_II/anteproyecto/images/receptor_block_diagram.PNG)
+    
+      ![Diagrama de bloques IR](parte_II/anteproyecto/images/receptor_block_diagram.PNG)
   - Señales típicas:
-    ![receptor_signals](parte_II/anteproyecto/images/receptor_signals.PNG)
+    
+      ![receptor_signals](parte_II/anteproyecto/images/receptor_signals.PNG)
   - Circuito de aplicación:
-    ![receptor_signals](parte_II/anteproyecto/images/receptor_app_circuit.PNG)
+    
+      ![receptor_signals](parte_II/anteproyecto/images/receptor_app_circuit.PNG)
 
 - **Emisor infrarrojo LED NTE30047**:
   - Características:
@@ -20,12 +23,14 @@
     - Corriente pico máxima: 2 A.
     - Espectro de emisión: 940 +/- 50 nm.
   - Estructura:
-    ![transmisor](parte_II/anteproyecto/images/transmisor.PNG)
+    
+      ![transmisor](parte_II/anteproyecto/images/transmisor.PNG)
 
 - **Módulo de desarrollo basado en DEMOQE128:**
   - Programación: Lenguaje C, entorno CodeWarrior con Processor Expert de Metrowerk.
   - Hardware:
-    ![DEMOQE128](parte_I/anteproyecto/images/demoqe.PNG)
+      
+      ![DEMOQE128](parte_I/anteproyecto/images/demoqe.PNG)
 
 - **Sensor de medición de distancia por infrarrojo SHARP GP2D12:**
   - Características:
@@ -33,11 +38,14 @@
     - Alimentación de 4.5V a 5.5V.
     - Salida analógica.
   - Diagrama de bloques.
-    ![Diagrama de bloques IR](parte_I/anteproyecto/images/IR_sensor_block_diagram.PNG)
+      
+      ![Diagrama de bloques IR](parte_I/anteproyecto/images/IR_sensor_block_diagram.PNG)
   - Voltaje de salida en función de la distancia.
-    ![Salida IR](parte_I/anteproyecto/images/IR_sensor_graph.PNG)
+      
+      ![Salida IR](parte_I/anteproyecto/images/IR_sensor_graph.PNG)
   - Linealidad de la medida.
-    ![Linealidad IR](parte_I/anteproyecto/images/IR_distance.PNG)
+      
+      ![Linealidad IR](parte_I/anteproyecto/images/IR_distance.PNG)
 
 - **Sensor de ultrasonido DEVANTECH SRF04:**
   - Características:
