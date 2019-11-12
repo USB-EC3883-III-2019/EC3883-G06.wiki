@@ -24,8 +24,8 @@ Al igual que se puede observar en la figura 2, el protocolo de comunicación con
 
   - **Acondicionamiento para el sensor IR:**  se requerirá filtrar la señal con una frecuencia de corte de 10Hz, lo cual se puede implementar mediante un filtro pasabajo pasivo y un seguidor de voltaje con OpAm.
   - **Acondicionamiento para el sensor de ultrasonido**: debido a que la salida es TTL 5V, es necesario atenuar la señal hasta 3V. Esto se puede lograr mediante un simple divisor de voltaje.
-  - **Acondicionamiento transmisor IR**:
-  - **Acondicionamiento receptor IR**:
+  - **Acondicionamiento transmisor IR**: el transmisor consiste en un simple LED IR NTE30047. Se emplea un transistor NPN en régimen corte-saturación con el transmisor en el colector. La señal modulada se aplica en la base del transistor, de modo que el transmisor reproduzca la secuencia de pulsos digitales deseados. Las resistencias de la base y el colector de calculan de tal manera que el transistor siempre opera en corte-saturación y la corriente sea inferior a 150mA (máximo soportada por el transmisor).
+  - **Acondicionamiento receptor IR**: el receptor TSOP1136 implementa en el integrado todo el circuito de acondicionamiento necesario, de modo que simplemente se requiere una resistencia entre los pines de salida y tierra para obtener los pulsos digitales. Dicha resistencia se escoge de un valor de 120k ohms.
 
 ### Estructura del firmware.
 
@@ -42,7 +42,8 @@ Para ambos sensores se emplearán circuitos de acondicionamiento para adecuar su
 Para esto se empleará el módulo de comunicación serial asíncrono del microcontrolador. Esto permitirá condificar la información deseada en bits, siendo necesario asegurar un canal estable mediante los transceivers infrarrojos. La conexión RX-TX se muestra en la próxima figura, siendo en este caso substituido los cables por enlaces infrarrojos. 
 
 ![Conexion serial](parte_II/anteproyecto/images/serial_com.PNG)
-*Figura x. Conexión serial entre microcontroladores.*
+
+*Figura 3. Conexión serial entre microcontroladores.*
 
 ### Interfaz gráfica para la visualización de los datos
 
@@ -50,7 +51,7 @@ La interfaz gráfica sera programada en el lenguaje _python_, usando la librerí
 
 ![Interfaz en PyQt](parte_II/anteproyecto/images/Interface.png)
 
-*Figura x. Prototipo para la interfaz gráfica*
+*Figura 4. Prototipo para la interfaz gráfica*
 
 Como se puede observar en el prototipo de interfaz gráfica se tienen dos "Displays" en los que se mostrarán el mensaje que será enviado y el mensaje que se ha recibido. Además, exite una sección para elegir el modo de operación y otra para designar las zonas a las cuales enviará el mensaje cada una de las torres. Por último, se colocó un botón que debe ser presionado para enviar el mensaje.
 
