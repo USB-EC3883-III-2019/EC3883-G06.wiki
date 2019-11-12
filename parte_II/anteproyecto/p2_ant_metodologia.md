@@ -13,10 +13,17 @@ Tal como se puede ver en la imagen 1, solo una de las torres actuará como maest
 
 En la siguiente imagen se muestra el esquema del protocolo de comunicación a utilizar:
 
-![Protocolo de comunicación de comunicación](parte_II/anteproyecto/images/Protocolo_de_Comunicacion2.png)
+![Protocolo de comunicación](parte_II/anteproyecto/images/Protocolo_de_Comunicacion2.png)
 *Figura 2. Protocolo de comunicación*
 
 Al igual que se puede observar en la figura 2, el protocolo de comunicación consiste en 4 bytes, en los cuales será envíado el mensaje en los dos primeros bytes y las zonas en los bytes 3 y 4. La zona 1 y el bit de maestro/esclavo solo serán enviados desde la PC hacia el microcontrolador (para indicarle la primera zona adonde se debe enviar el mensaje y su modo de operación), por lo que no serán enviados al resto de los microcontroladores. La zona 1 y el bit maestro/esclavo serán sustuidos por ceros una vez el microcontrolador detecte la zona a la cual debe enviar el mensaje y su modo. Es importante aclarar que los encabezados fueron escogidos de esa manera para evitar problemas de sincronización a nivel de capa física una vez que se envíe la señal a través del infrarrojo.
+
+### Esquema de conexión
+
+En la siguiente figura se muestra el esquema de conexión de todos los componentes del proyecto:
+
+![Esquema de conexión](parte_II/anteproyecto/images/Esquema_de_conexion.png)
+*Figura 3. Esquema de conexión*
 
 ### Circuitos de acondicionamiento.
 
