@@ -55,9 +55,11 @@
     - Trigger de 10us.
     - Salida PWM TTL.
   - Diagrama de bloques:
-    ![Pinout](parte_I/anteproyecto/images/US_pinout.PNG)
+      
+      ![Pinout](parte_I/anteproyecto/images/US_pinout.PNG)
   - Diagrama de timing:
-    ![Timing](parte_I/anteproyecto/images/US_timing.PNG)
+      
+      ![Timing](parte_I/anteproyecto/images/US_timing.PNG)
 
 - **Motor de pasos Airpax con driver ULN2064:**
   - Características:

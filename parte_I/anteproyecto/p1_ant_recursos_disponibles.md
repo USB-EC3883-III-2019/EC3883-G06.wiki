@@ -3,7 +3,8 @@
 - **Módulo de desarrollo basado en DEMOQE128:**
   - Programación: Lenguaje C, entorno CodeWarrior con Processor Expert de Metrowerk.
   - Hardware:
-    ![DEMOQE128](parte_I/anteproyecto/images/demoqe.PNG)
+      
+      ![DEMOQE128](parte_I/anteproyecto/images/demoqe.PNG)
 
 - **Sensor de medición de distancia por infrarrojo SHARP GP2D12:**
   - Características:
@@ -11,11 +12,14 @@
     - Alimentación de 4.5V a 5.5V.
     - Salida analógica.
   - Diagrama de bloques.
-    ![Diagrama de bloques IR](parte_I/anteproyecto/images/IR_sensor_block_diagram.PNG)
+      
+      ![Diagrama de bloques IR](parte_I/anteproyecto/images/IR_sensor_block_diagram.PNG)
   - Voltaje de salida en función de la distancia.
-    ![Salida IR](parte_I/anteproyecto/images/IR_sensor_graph.PNG)
+      
+      ![Salida IR](parte_I/anteproyecto/images/IR_sensor_graph.PNG)
   - Linealidad de la medida.
-    ![Linealidad IR](parte_I/anteproyecto/images/IR_distance.PNG)
+      
+      ![Linealidad IR](parte_I/anteproyecto/images/IR_distance.PNG)
 
 - **Sensor de ultrasonido DEVANTECH SRF04:**
   - Características:
@@ -25,9 +29,11 @@
     - Trigger de 10us.
     - Salida PWM TTL.
   - Diagrama de bloques:
-    ![Pinout](parte_I/anteproyecto/images/US_pinout.PNG)
+      
+      ![Pinout](parte_I/anteproyecto/images/US_pinout.PNG)
   - Diagrama de timing:
-    ![Timing](parte_I/anteproyecto/images/US_timing.PNG)
+      
+      ![Timing](parte_I/anteproyecto/images/US_timing.PNG)
 
 - **Motor de pasos Airpax con driver ULN2064:**
   - Características:
@@ -35,9 +41,11 @@
     - Alimentación de 5V.
     - Emplea driver ULN2064.
   - Diagrama de pines del driver
-      ![Driver](parte_I/anteproyecto/images/motor_driver.PNG)
+        
+        ![Driver](parte_I/anteproyecto/images/motor_driver.PNG)
   - Secuencia de pasos
-      ![Secuencia de pasos](parte_I/anteproyecto/images/motor_sequence.PNG)
+        
+        ![Secuencia de pasos](parte_I/anteproyecto/images/motor_sequence.PNG)
 
 - **Transmisor bluetooth EB501-SER adapter:**
   - Características:
@@ -46,7 +54,8 @@
     - Hasta 8 dispositivos.
     - Bande de 2.4GHz.  
   - Hardware:
-    ![bluetooth](parte_I/anteproyecto/images/bluetooth.PNG)
+      
+      ![bluetooth](parte_I/anteproyecto/images/bluetooth.PNG)
 
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p1_ant_referencias)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)
