@@ -42,10 +42,10 @@
     - Emplea driver ULN2064.
   - Diagrama de pines del driver
         
-        ![Driver](parte_I/anteproyecto/images/motor_driver.PNG)
+      ![Driver](parte_I/anteproyecto/images/motor_driver.PNG)
   - Secuencia de pasos
         
-        ![Secuencia de pasos](parte_I/anteproyecto/images/motor_sequence.PNG)
+      ![Secuencia de pasos](parte_I/anteproyecto/images/motor_sequence.PNG)
 
 - **Transmisor bluetooth EB501-SER adapter:**
   - Características:
