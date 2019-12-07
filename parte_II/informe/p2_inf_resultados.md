@@ -26,4 +26,27 @@ Figura X
 
 ### Modo Slave
 
+### Configuración del microcontrolador
+
+Se verificó, que al mandar el mensaje de configuración de la computadora al microcontrolador, este se configurara correctamente. Se obtuvo que la configuración del microcontrolador ocurrió tal como lo esperado.
+
 ### Recepción del mensaje
+
+En primer lugar se midió que el mensaje llegara al receptor. Se muestra a continuación el mensaje medido en el osciloscopio:
+
+Figura X
+
+Tal como se puede observar en la imagen el mensaje es captado correctamente por el receptor infrarrojo.
+
+Posteriormente, se verificó que se mostrara el mensaje recibido correctamente en pantalla, lo cual ocurrió satisfactoriamente. A continuación se muestra la captura pertinente:
+
+Figura X
+
+### Movimiento del motor y retransmisión del mensaje
+
+Al recibir el mensaje, se observó que el motor se trasladaba hacia la zona respectiva indicada por el mensaje, y que el mensaje era enviado. Se muestra debajo la medición del mensaje en el transmisor:
+
+Figura X
+
+[Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p2_inf_conclusiones)  
+[Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki) 
