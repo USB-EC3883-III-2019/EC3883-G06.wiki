@@ -26,7 +26,7 @@ Se muestra a continuación el presupuesto estimado para construir el proyecto:
 | **LED Infrarrojo** | **1** | **Texas Instruments** | **1.05$** | **Digikey.com** |
 | **Receptor Infrarrojo** | **1** | **Texas Instruments** | **1.33$** | **Digikey.com** |
 | **Compuerta AND** | **1** | **Texas Instruments** | **0.27$** | **Digikey.com** |
-| **Transistor 2N3904** | **1** | **Texas Instruments** | **0.2$** | **Digikey.com** |
+| **Transistor 2N3904** | **1** | **ON Semiconductor** | **0.2$** | **Digikey.com** |
 |  |  | **Total** | **77.66$** |  |
 
 Cabe destacar que los precios mostrados son precios para compra al menor. Si se planea masificar el producto el presupuesto para cada dispositivo sería notablemente menor al presentado.
