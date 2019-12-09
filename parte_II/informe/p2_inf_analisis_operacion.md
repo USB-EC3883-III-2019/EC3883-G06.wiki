@@ -42,9 +42,8 @@ La interfaz con el usuario permite realizar las siguientes tareas:
 - Visualizar los mensajes recibidos vía infrarrojo.
 
 A continuación se presenta una captura de pantalla de la interfaz desarrollada:
-![GUI](parte_II/informe/images/)
+![GUI](parte_II/informe/images/InterfazRecepcion.png)
 *Figura : GUI*
-
 
 [Siguiente](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki/p2_inf_procedimiento_experimental)  
 [Regresar a HOME](https://github.com/USB-EC3883-III-2019/EC3883-G06/wiki)
