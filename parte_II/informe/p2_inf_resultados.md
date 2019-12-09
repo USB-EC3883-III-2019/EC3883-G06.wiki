@@ -21,7 +21,7 @@ Como se puede apreciar en la figura el mensaje enviado es correcto tal como esta
 
 ### Recepción del mensaje
 
-Al recibir un mensaje, este era mostrado en la pantalla si correspondía con el mensaje original envíado, tal como era previsto. Se muestra a continuación la medición hecha en el receptor infrarrojo para verificar que efectivamente se recibía el mensaje:
+Al recibir un mensaje, este era mostrado en la pantalla si correspondía con el mensaje original envíado, tal como era previsto. Se muestra a continuación el mensaje recibido en la interfaz:
 
 ![InterfazMaster](parte_II/informe/images/InterfazMaster.png)
 *Figura 2. Señal Recibida en interfaz master*
