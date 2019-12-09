@@ -27,11 +27,11 @@ La máquina de estados del sistema posee ocho estados los cuales son: read confi
 
 ### Hardware empleado.
 
-Para el desarrollo de este proyecto se emplearon los siguientes componentes:
-- ***Transmisión infrarroja:***
-- ***Recepción infrarroja:***
-- ***Desplazamiento de la torre:***
-- ***Medición de la distancia hasta la siguiente torre:***
+El proyecto desarrollado involucró las siguientes funciones en hardware:
+- ***Transmisión infrarroja:*** emplea un LED infrarrojo NTE30047, el cual recibe una señal modulada mediante una compuerta AND. Dicha señal posee una frecuencia de portadora de 36kH. La moduladora proviene del microcontrolador a 3600 baud.
+- ***Recepción infrarroja:*** emplea un receptor infrarrojo TSOP1136, el cual recibe la señal modulada y genera una salida invertida a 3600 baud. Dicha inversión se toma en cuenta en el firmware.
+- ***Desplazamiento de la torre:*** la torre se encuentra montada sobre un motor de pasos Airpax con driver ULN2064. El microcontrolador genera la secuencia de pasos necesario para mover dicho motor según la configuración enviada desde la PC.
+- ***Medición de la distancia hasta la siguiente torre:*** emplea un sonar DEVANTECH SRF04 el cual es manejado desde el microcontrolador para generar una medición de la distancia a la siguiente torre.
 
 ### Interfaz con el usuario.
 
